@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sri Sivadurga Auto Mobiles</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Sri Sivadurga Auto Mobiles</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="reviews.php">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html">Book Service</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Title Section -->
+    <section style="background-color: var(--dark-black); color: var(--white); text-align: center; padding: 4rem 1rem;">
+        <h1>Contact Us</h1>
+        <p>Get in touch for expert car repair and maintenance.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 style="margin-bottom: 2rem;">Get In Touch</h2>
+                <p><i data-lucide="map-pin"></i> Pithapuram Bypass Road, Andhra Pradesh (PIN: 533450), Near Kakinada Highway.</p>
+                <p><i data-lucide="phone"></i> <a href="tel:6301915183" style="color: inherit; text-decoration: none;">6301915183</a></p>
+                <p><i data-lucide="message-circle"></i> <a href="https://wa.me/916301915183" target="_blank" style="color: inherit; text-decoration: none;">WhatsApp Us</a></p>
+                <p><i data-lucide="mail"></i> info@srisivadurga.com</p>
+                
+                <div style="margin-top: 3rem;">
+                    <h3>Workshop Hours</h3>
+                    <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
+                    <p>Sunday: Closed (Emergency only)</p>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div style="margin-top: 2rem; width: 100%; height: 300px; background-color: #eee; border-radius: 10px; display: flex; align-items: center; justify-content: center; border: 1px solid #ccc;">
+                    <p style="text-align: center; color: #666;"><i data-lucide="map" style="display: block; margin: 0 auto 10px;"></i> Google Maps Location Placeholder<br>(Pithapuram Bypass Road)</p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h2 style="margin-bottom: 2rem;">Send a Message</h2>
+                <form id="contact-form" action="insert.php" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Call Button -->
+    <a href="tel:6301915183" class="sticky-call">
+        <i data-lucide="phone"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3 style="color: var(--primary-red); margin-bottom: 1rem;">Sri Sivadurga Auto Mobiles</h3>
+                <p>Your trusted local mechanic for over 15 years. Quality service at affordable prices.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="index.html" style="color: #ccc; text-decoration: none;">Home</a></li>
+                    <li><a href="about.html" style="color: #ccc; text-decoration: none;">About</a></li>
+                    <li><a href="services.html" style="color: #ccc; text-decoration: none;">Services</a></li>
+                    <li><a href="reviews.php" style="color: #ccc; text-decoration: none;">Reviews</a></li>
+                    <li><a href="contact.html" style="color: #ccc; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Contact Us</h4>
+                <p>Pithapuram Bypass Road, AP</p>
+                <p>Phone: 6301915183</p>
+                <p>Email: info@srisivadurga.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Sri Sivadurga Auto Mobiles. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

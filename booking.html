@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Service - Sri Sivadurga Auto Mobiles</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Sri Sivadurga Auto Mobiles</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="reviews.php">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html">Book Service</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Title Section -->
+    <section style="background-color: var(--dark-black); color: var(--white); text-align: center; padding: 4rem 1rem;">
+        <h1>Book Your Service</h1>
+        <p>Schedule an appointment with our expert mechanic today.</p>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" style="max-width: 800px; margin: 0 auto;">
+        <div class="contact-form">
+            <h2 class="section-title">Service Booking Form</h2>
+            <form id="booking-form" action="insert.php" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Required</label>
+                    <select id="service" name="service" required style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 5px;">
+                        <option value="">-- Select a Service --</option>
+                        <option value="General Service">General Service</option>
+                        <option value="Engine Repair">Engine Repair</option>
+                        <option value="Oil Change">Oil Change</option>
+                        <option value="Brake Repair">Brake Repair</option>
+                        <option value="Diagnostics">Diagnostics</option>
+                        <option value="Emergency Help">Emergency Help</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Additional Details (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your car's issue..."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sticky Call Button -->
+    <a href="tel:6301915183" class="sticky-call">
+        <i data-lucide="phone"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3 style="color: var(--primary-red); margin-bottom: 1rem;">Sri Sivadurga Auto Mobiles</h3>
+                <p>Your trusted local mechanic for over 15 years. Quality service at affordable prices.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="index.html" style="color: #ccc; text-decoration: none;">Home</a></li>
+                    <li><a href="about.html" style="color: #ccc; text-decoration: none;">About</a></li>
+                    <li><a href="services.html" style="color: #ccc; text-decoration: none;">Services</a></li>
+                    <li><a href="reviews.php" style="color: #ccc; text-decoration: none;">Reviews</a></li>
+                    <li><a href="contact.html" style="color: #ccc; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Contact Us</h4>
+                <p>Pithapuram Bypass Road, AP</p>
+                <p>Phone: 6301915183</p>
+                <p>Email: info@srisivadurga.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Sri Sivadurga Auto Mobiles. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

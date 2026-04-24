@@ -1,0 +1,7 @@
+{
+  "name": "Sri Sivadurga Auto Mobiles - 15+ Years Experience",
+  "description": "Professional, honest, and affordable car repair services by an experienced local mechanic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
